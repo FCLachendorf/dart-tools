@@ -1,7 +1,7 @@
 {
   "events": {
     "1422": {
-      "checkedAt": "2026-12-06T10:29:23Z",
+      "checkedAt": "2026-12-06T19:20:35Z",
       "participants": {
         "172473": {
           "counter": 3,
@@ -10,7 +10,7 @@
           "games": 6,
           "legs": "166:110",
           "participantId": 172473,
-          "performanceCheckedAt": "2026-12-06T10:29:24Z",
+          "performanceCheckedAt": "2026-12-06T19:20:36Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "2",
@@ -24,26 +24,26 @@
           "games": 5,
           "legs": "114:128",
           "participantId": 172475,
-          "performanceCheckedAt": "2026-12-06T10:29:24Z",
-          "performanceKnown": true,
-          "performanceStale": false,
-          "place": "5",
-          "points": 4.0,
-          "sets": "27:33"
-        },
-        "172477": {
-          "counter": 0,
-          "displayName": "Team Utd. Südheide C",
-          "finish": 103,
-          "games": 5,
-          "legs": "118:112",
-          "participantId": 172477,
-          "performanceCheckedAt": "2026-12-06T10:29:25Z",
+          "performanceCheckedAt": "2026-12-06T19:20:37Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "4",
           "points": 4.0,
-          "sets": "29:31"
+          "sets": "27:33"
+        },
+        "172477": {
+          "counter": 1,
+          "displayName": "Team Utd. Südheide C",
+          "finish": 103,
+          "games": 6,
+          "legs": "140:133",
+          "participantId": 172477,
+          "performanceCheckedAt": "2026-12-06T19:20:38Z",
+          "performanceKnown": true,
+          "performanceStale": false,
+          "place": "6",
+          "points": 4.0,
+          "sets": "34:38"
         },
         "172478": {
           "counter": 0,
@@ -52,10 +52,10 @@
           "games": 5,
           "legs": "101:136",
           "participantId": 172478,
-          "performanceCheckedAt": "2026-12-06T10:29:26Z",
+          "performanceCheckedAt": "2026-12-06T19:20:39Z",
           "performanceKnown": true,
           "performanceStale": false,
-          "place": "6",
+          "place": "5",
           "points": 4.0,
           "sets": "26:34"
         },
@@ -63,15 +63,15 @@
           "counter": 0,
           "displayName": "Bulls Eye C",
           "finish": null,
-          "games": 5,
-          "legs": "72:147",
+          "games": 6,
+          "legs": "93:169",
           "participantId": 172487,
-          "performanceCheckedAt": "2026-12-06T10:29:23Z",
+          "performanceCheckedAt": "2026-12-06T19:20:36Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "7",
-          "points": 0.0,
-          "sets": "14:46"
+          "points": 2.0,
+          "sets": "21:51"
         },
         "172488": {
           "counter": 2,
@@ -80,7 +80,7 @@
           "games": 5,
           "legs": "114:118",
           "participantId": 172488,
-          "performanceCheckedAt": "2026-12-06T10:29:25Z",
+          "performanceCheckedAt": "2026-12-06T19:20:38Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "3",
@@ -94,7 +94,7 @@
           "games": 5,
           "legs": "151:85",
           "participantId": 172491,
-          "performanceCheckedAt": "2026-12-06T10:29:26Z",
+          "performanceCheckedAt": "2026-12-06T19:20:39Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "1",
@@ -102,10 +102,10 @@
           "sets": "42:18"
         }
       },
-      "updatedAt": "2026-12-06T10:29:23Z"
+      "updatedAt": "2026-12-06T19:20:35Z"
     },
     "1428": {
-      "checkedAt": "2026-12-06T10:29:27Z",
+      "checkedAt": "2026-12-06T19:20:40Z",
       "participants": {
         "171880": {
           "counter": 0,
@@ -114,7 +114,7 @@
           "games": 6,
           "legs": "74:194",
           "participantId": 171880,
-          "performanceCheckedAt": "2026-12-06T10:29:29Z",
+          "performanceCheckedAt": "2026-12-06T19:20:41Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "7",
@@ -128,7 +128,7 @@
           "games": 5,
           "legs": "159:51",
           "participantId": 171883,
-          "performanceCheckedAt": "2026-12-06T10:29:31Z",
+          "performanceCheckedAt": "2026-12-06T19:20:43Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "2",
@@ -142,7 +142,7 @@
           "games": 5,
           "legs": "149:85",
           "participantId": 172474,
-          "performanceCheckedAt": "2026-12-06T10:29:29Z",
+          "performanceCheckedAt": "2026-12-06T19:20:41Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "1",
@@ -156,7 +156,7 @@
           "games": 5,
           "legs": "115:124",
           "participantId": 172476,
-          "performanceCheckedAt": "2026-12-06T10:29:30Z",
+          "performanceCheckedAt": "2026-12-06T19:20:42Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "5",
@@ -170,7 +170,7 @@
           "games": 6,
           "legs": "121:154",
           "participantId": 172479,
-          "performanceCheckedAt": "2026-12-06T10:29:31Z",
+          "performanceCheckedAt": "2026-12-06T19:20:43Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "4",
@@ -184,7 +184,7 @@
           "games": 5,
           "legs": "127:100",
           "participantId": 172503,
-          "performanceCheckedAt": "2026-12-06T10:29:28Z",
+          "performanceCheckedAt": "2026-12-06T19:20:41Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "3",
@@ -198,7 +198,7 @@
           "games": 6,
           "legs": "126:163",
           "participantId": 172509,
-          "performanceCheckedAt": "2026-12-06T10:29:30Z",
+          "performanceCheckedAt": "2026-12-06T19:20:42Z",
           "performanceKnown": true,
           "performanceStale": false,
           "place": "6",
@@ -206,9 +206,9 @@
           "sets": "27:45"
         }
       },
-      "updatedAt": "2026-12-06T10:29:27Z"
+      "updatedAt": "2026-12-06T19:20:40Z"
     }
   },
-  "updatedAt": "2026-12-06T10:29:31Z",
+  "updatedAt": "2026-12-06T19:20:43Z",
   "version": 2
 }
